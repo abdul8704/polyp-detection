@@ -1,0 +1,9 @@
+# Nasal Polyp Detection — YOLOv8 Dataset Config
+# Paths are relative to this file's directory.
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['polyp']
